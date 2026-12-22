@@ -16,15 +16,15 @@
         // Update is called once per frame
         void Update()
         {
-            jogador.AddForce(0, 0, 10);
+            jogador.AddForce(0, 0, 2);
             if (Keyboard.current.leftArrowKey.isPressed)
             {
-                jogador.AddForce(-12, 0, 0);
+                jogador.AddForce(-5, 0, 0);
             }
 
             if (Keyboard.current.rightArrowKey.isPressed)
             {
-                jogador.AddForce(12, 0, 0);
+                jogador.AddForce(5, 0, 0);
             }
 
             if (transform.position.y < -1)
