@@ -1,0 +1,28 @@
+{
+  "perguntas": [
+    {
+      "pergunta": "Qual é a capital de Portugal?",
+      "opcoes": ["Porto", "Lisboa", "Coimbra", "Faro"],
+      "resposta": "Lisboa",
+      "dificuldade": "facil"
+    },
+    {
+      "pergunta": "Quanto é 12 x 8?",
+      "opcoes": ["86", "96", "108", "92"],
+      "resposta": "96",
+      "dificuldade": "medio"
+    },
+    {
+      "pergunta": "Qual é o elemento químico com símbolo Au?",
+      "opcoes": ["Prata", "Cobre", "Ouro", "Ferro"],
+      "resposta": "Ouro",
+      "dificuldade": "dificil"
+    },
+    {
+      "pergunta": "Em que ano ocorreu a Revolução Francesa?",
+      "opcoes": ["1776", "1789", "1804", "1815"],
+      "resposta": "1789",
+      "dificuldade": "dificil"
+    }
+  ]
+}
