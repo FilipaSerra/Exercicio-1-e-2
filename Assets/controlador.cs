@@ -1,28 +1,18 @@
+
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class controlador : MonoBehaviour
 {
+    // Reiniciar o nível 1
     public void reiniciar()
     {
-        UnityEngine.SceneManagement.SceneManager.LoadScene("nivel1");
+        SceneManager.LoadScene("nivel1");
     }
 
-public void mudar()
+    // Avançar para o nível 2
+    public void mudar()
     {
-        UnityEngine.SceneManagement.SceneManager.LoadScene("nivel2");
-    }
-
-
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-
+        SceneManager.LoadScene("nivel2");
     }
 }
