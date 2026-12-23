@@ -7,7 +7,7 @@ public class controlador : MonoBehaviour
     // Reiniciar o nível 1
     public void reiniciar()
     {
-        SceneManager.LoadScene("nivel1");
+        SceneManager.LoadScene("menu");
     }
 
     // Avançar para o nível 2
